@@ -7,5 +7,5 @@ How to:
 * [[curate glycan extraction to improve the models|Glycan Extraction from Manuscript Figures]]
 * [[self-contained docker-compose installation|]]
 
-Check our [[frequently asked questions|Glycan Image Extractor FAQ]], [GitHub repository](../../tree/dev), or submit an [issue](../../issues)!
+Check our [[frequently asked questions|Glycan Image Extractor FAQ]], [GitHub repository](../tree/dev), or submit an [issue](../issues)!
 
