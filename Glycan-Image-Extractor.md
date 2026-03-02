@@ -1,10 +1,11 @@
 The Glycan Image Extractor extracts and identifies glycans in manuscripts figures, complex multi-glycan images, and simple glycan images to facilitate knowledge extraction and linking from published glycobiology papers and online resources to glycan knowledgebases. The extractor also facilitates community driven improvement of the underlying deep-learning models. 
 
 How to:
-* [extract glycans from manuscript figures](Glycan Extraction from Manuscript Figures)
-* extract glycans from multi-glycan images
-* extract glycans from simple glycan images
-* curate glycobiology manuscripts to improve extraction
+* [[extract glycans from manuscript figures|Glycan Extraction from Manuscript Figures]]
+* [[extract glycans from multi-glycan images|]]
+* [[extract glycans from simple glycan images|]]
+* [[curate glycan extraction to improve the models|Glycan Image Curation]]
+* [[self-contained docker-compose installation|]]
 
-Check our frequently asked questions!
+Check our [[frequently asked questions|Glycan Image Extractor FAQ]]!
 
