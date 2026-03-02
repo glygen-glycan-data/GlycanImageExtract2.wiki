@@ -1,5 +1,3 @@
-# Glycan Image Extractor
-
 The Glycan Image Extractor extracts and identifies glycans in manuscripts figures, complex multi-glycan images, and simple glycan images to facilitate knowledge extraction and linking from published glycobiology papers and online resources to glycan knowledgebases. The extractor also facilitates community driven improvement of the underlying deep-learning models. 
 
 How to:
