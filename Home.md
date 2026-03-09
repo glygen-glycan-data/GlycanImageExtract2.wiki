@@ -4,7 +4,7 @@ How to:
 * [[extract glycans from manuscript figures|Glycan Extraction from Manuscript Figures]]
 * [[extract glycans from multi-glycan images|]]
 * [[extract glycans from simple glycan images|]]
-* [[curate glycan extraction to improve the models|Glycan Extraction from Manuscript Figures]]
+* [[curate glycan extraction to improve the models|Community Curation of Glycan Extraction from Manuscripts]]
 * [[self-contained docker-compose installation|]]
 
 Check our [[frequently asked questions|Glycan Image Extractor FAQ]], [GitHub repository](../tree/dev), or submit an [issue](../issues)!
