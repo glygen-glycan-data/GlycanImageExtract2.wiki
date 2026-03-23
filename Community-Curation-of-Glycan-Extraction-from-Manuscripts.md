@@ -11,9 +11,20 @@ By following the three simple steps outlined below, you can contribute to our gr
 <img width="567" height="300" alt="image" src="https://github.com/user-attachments/assets/7b0dfe89-659a-401a-af4d-191200edaa1d" />  
 
 2. For each annotation, you can now mark GOOD/BAD as shown below. This makes **annotating the TSV file easier**, as it eliminates the need to switch back and forth between the PDF and the TSV file. For all correct annotations as shown here, you can mark **GOOD** by clicking on the **green arrow** next to the corresponding image. This will result in the annotated pdf having green rectangles around correctly annotated images and red rectangles around incorrectly annotated images. 
-<img width="814" height="404" alt="image" src="https://github.com/user-attachments/assets/b4cd6adc-8bd9-4336-bea1-b44d9ac3bf10" />
+<img width="614" height="304" alt="image" src="https://github.com/user-attachments/assets/b4cd6adc-8bd9-4336-bea1-b44d9ac3bf10" />
+<br>
+</br>
+a. As you may notice, we have marked GOOD for those glycan images that do not have the area above the curly bracket annotated. This is totally fine! Here are a few more examples to show you GOOD glycan annotations, so that you can mark them correctly. 
 
-2. 1. As you may notice, we have marked GOOD for those glycan images that do not have the area above the curly bracket annotated. This is totally fine! Here are a few more examples to show you GOOD glycan annotations, so that you can mark them correctly. 
 
+| Image | Description |
+|-------|-------------|
+| <img src="https://github.com/user-attachments/assets/f5f999c5-ed36-4a6e-81eb-863e24922e6b" width="1000"> | The additional branch containing four monosaccharides represents a separate glycan located very close to the main glycan. This is evident because there are **no visible linkages connecting** the two structures. Thus, this is a **GOOD** annotation. |
+| <img src="https://github.com/user-attachments/assets/06e0cd9a-11c2-4d2d-8451-442827590828" width="800"> | These structures are additional examples containing **only the main** glycan structure. Any additional accessory structure displayed alongside the main structure is **excluded**, including the images in the area **above the curly brackets**. Thus, this is a **GOOD annotation**. |
 
- 
+<br> 
+</br>
+_As a summary, a few things to keep in mind while marking annotated images as **GOOD** are:_
+* The glycan annotation must include only the main glycan structure – any additional accessory structures are to be excluded to make it a GOOD annotation.
+* All the types of monosaccharides are to be represented as is. This means that blue squares (N-acetylglucoamine), green circles (Mannose), yellow circles (Galactose), Purple diamonds (Sialic acid) and red triangles ( Fucose) are to be represented exactly as is in the annotated image. You will find examples of misrepresentation in Step 2.3 which will make it a BAD annotation. 
+* All the monosaccharides should be present to make a GOOD annotation. Even a single missing monosaccharide makes it a BAD annotation. 
