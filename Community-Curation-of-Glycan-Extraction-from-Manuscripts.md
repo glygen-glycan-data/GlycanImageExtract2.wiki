@@ -1,14 +1,15 @@
-## What if my results are not satisfactory? Submit curated results to the extractor team to improve the tool!
-Welcome! You have come to the right place to help improve the **Glycan Image Extractor** and obtain better results from the tool. Thank you for choosing to contribute data to train our models better to serve you the best possible version of Glycan Image Extractor. 
+**Submit results for improvement**
+
+Welcome. This platform enables you to contribute to the enhancement of the Glycan Image Extractor. Your curated submissions help refine our models and improve overall performance.
 
 This tool supports the extraction and annotation of glycan images from any open-source scientific research article, as well as from any PDF document you upload. Your contributions will help lay the foundation for our long-term vision of creating a unified, accessible repository of glycan images.
 This page includes **helpful hyperlinks**, **example images** and **step-by-step instructions** that will guide you through the process. You can also refer to the **FAQs** at the end for any questions you may have.
  
 By following the three simple steps outlined below, you can contribute to our growing, community-curated repository of manually annotated glycan images. These annotations serve as the gold-standard training data for our YOLO model and play a crucial role in improving the accuracy and performance of Glycan Image Extractor.
 
-### Step 1: Manually Review and Validate Annotated Glycans
+**Step 1: Manually Review and Validate Annotated Glycans**
 1. Once you click on your annotated PDF (**your result**), you will be redirected to a page displaying all the figures from the document, along with the corresponding extracted glycans, each presented and annotated individually (as shown below).
-<img width="567" height="300" alt="image" src="https://github.com/user-attachments/assets/7b0dfe89-659a-401a-af4d-191200edaa1d" />  
+<a href="https://drive.google.com/file/d/17LLXtJCXW278B6TpQ3IFFISd5q3VA9dG/view?usp=sharing" target ="_blank"> <img width="567" height="300" alt="image" src="https://github.com/user-attachments/assets/7b0dfe89-659a-401a-af4d-191200edaa1d" />  </a>
 <br>
 
 2. For each annotation, you can now mark GOOD/BAD as shown below. This makes **annotating the TSV file easier**, as it eliminates the need to switch back and forth between the PDF and the TSV file. For all correct annotations as shown here, you can mark **GOOD** by clicking on the **green arrow** next to the corresponding image. This will result in the annotated pdf having green rectangles around correctly annotated images and red rectangles around incorrectly annotated images. 
@@ -33,3 +34,10 @@ By following the three simple steps outlined below, you can contribute to our gr
 - <b>All</b> the monosaccharides should be present to make a <b>GOOD</b> annotation. Even a single missing monosaccharide makes it a <b>BAD</b> annotation.  
 
 For any incorrect annotations such as missing a few monosaccharides or a branch of a glycan, or any incorrect representation, you can mark BAD by clicking on the red arrow next to the corresponding image. You can do this multiple times, which will be marked as -2, -3 respectively in the TSV file making it easier to differentiate between different types of BAD annotations. Below are a few examples for badly annotated glycans. 
+
+| Image | Description |
+|-------|-------------|
+| <img src="https://github.com/user-attachments/assets/0266f836-46a2-4db3-aeb1-2442c7297fa4" width="1000"> | <div style="max-width:100px;">These glycan structures, even though identified correctly are not annotated as such. They are dis-figured and only contain the number of each type of monosaccharide present. Thus, this is a **BAD** annotation.</div> |
+| <img src="https://github.com/user-attachments/assets/4a0c2e88-09cf-41e8-8297-fcc932e66e03" width="1000"> |<div style="max-width:100px;"> This glycan structure has a missing blue square (N-acetylglucosamine) in the middle of the annotation on the right. Thus, this is a BAD annotation. </div> |
+<br> 
+
