@@ -9,11 +9,14 @@ By following the three simple steps outlined below, you can contribute to our gr
 
 **Step 1: Manually Review and Validate Annotated Glycans**
 1. Once you click on your annotated PDF (**your result**), you will be redirected to a page displaying all the figures from the document, along with the corresponding extracted glycans, each presented and annotated individually (as shown below).
-<a href="https://drive.google.com/file/d/17LLXtJCXW278B6TpQ3IFFISd5q3VA9dG/view?usp=sharing" target ="_blank"> <img width="567" height="300" alt="image" src="https://github.com/user-attachments/assets/7b0dfe89-659a-401a-af4d-191200edaa1d" />  </a>
+
+<a href="https://drive.google.com/file/d/17LLXtJCXW278B6TpQ3IFFISd5q3VA9dG/view?usp=sharing" target ="_blank"> <img width="567" height="300" alt="image" src="https://github.com/user-attachments/assets/7b0dfe89-659a-401a-af4d-191200edaa1d" title = "Overview of result page showing annotated glycans"/>  </a>
 <br>
 
 2. For each annotation, you can now mark GOOD/BAD as shown below. This makes **annotating the TSV file easier**, as it eliminates the need to switch back and forth between the PDF and the TSV file. For all correct annotations as shown here, you can mark **GOOD** by clicking on the **green arrow** next to the corresponding image. This will result in the annotated pdf having green rectangles around correctly annotated images and red rectangles around incorrectly annotated images. 
-<img width="614" height="304" alt="image" src="https://github.com/user-attachments/assets/b4cd6adc-8bd9-4336-bea1-b44d9ac3bf10" />
+
+<a href="https://drive.google.com/file/d/1YPKn6hay6gH0_6wK6R29Gy6seHGtAYJ4/view?usp=sharing" target="_blank"> <img width="314" height="304" alt="image" src="https://github.com/user-attachments/assets/e11e595b-7162-40fa-b146-f864a31c185e" title="Overview of results page showing GOOD/BAD marking" /> </a>
+
 <br>
 
       a. As you may notice, we have marked GOOD for those glycan images that do not have the area above the curly bracket annotated. This is totally fine! Here are a few more examples to show you GOOD glycan annotations, so that you can mark them correctly. 
