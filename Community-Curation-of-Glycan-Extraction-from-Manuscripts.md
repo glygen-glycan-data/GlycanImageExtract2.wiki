@@ -15,8 +15,7 @@ By following the three simple steps outlined below, you can contribute to our gr
 
 2. For each annotation, you can now mark GOOD/BAD as shown below. This makes **annotating the TSV file easier**, as it eliminates the need to switch back and forth between the PDF and the TSV file. For all correct annotations as shown here, you can mark **GOOD** by clicking on the **green arrow** next to the corresponding image. This will result in the annotated pdf having green rectangles around correctly annotated images and red rectangles around incorrectly annotated images. 
 <p align = "center">
-<a href="https://drive.google.com/file/d/1YPKn6hay6gH0_6wK6R29Gy6seHGtAYJ4/view?usp=sharing" target="_blank"> <img width="214" height="304" alt="image" src="https://github.com/user-attachments/assets/e11e595b-7162-40fa-b146-f864a31c185e" title="Overview of results page showing GOOD/BAD marking" /> </a> </p>
-
+<a href="https://drive.google.com/file/d/17ZeW9VZuVAAX3NnSdsu416h4_2gG_mu0/view?usp=sharing" target="_blank"> <img width="314" height="304" alt="image" src="https://github.com/user-attachments/assets/d432ad71-e95f-4016-bbf5-733eb57c76f7" title="Overview of results page showing GOOD/BAD marking" /> </a> </p>
 <br>
 
 Here are a few more examples to show you GOOD glycan annotations, so that you can mark them correctly. 
