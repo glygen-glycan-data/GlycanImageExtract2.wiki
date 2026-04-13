@@ -4,7 +4,7 @@ This page provides a collection of example cases, accompanied by detailed explan
 
 **Marking extracted glycan structures GOOD/BAD**
 
-For all correct annotations as shown here, you can mark **GOOD** by clicking on the **green arrow** next to the corresponding image, and **BAD** by clicking on the **red arrow**. This will result in the annotated pdf having green rectangles around correctly annotated images and red rectangles around incorrectly annotated images. You can do this multiple times, for both **GOOD/BAD** annotations which will be marked as +2, +3, or -2, -3 respectively in the TSV file making it easier to differentiate between different types of **GOOD/BAD** annotations.
+For all correct annotations as shown here, you can mark **GOOD/BAD** by clicking on the **green/red arrow** next to the corresponding image, respectively. This will result in the annotated pdf having green rectangles around correctly annotated images and red rectangles around incorrectly annotated images. You can do this multiple times, for both **GOOD/BAD** annotations which will be marked as +2, +3, or -2, -3 respectively in the TSV file making it easier to differentiate between different types of **GOOD/BAD** annotations.
 <p align = "center">
 <a href="https://drive.google.com/file/d/17ZeW9VZuVAAX3NnSdsu416h4_2gG_mu0/view?usp=sharing" target="_blank"> <img width="314" height="304" alt="image" src="https://github.com/user-attachments/assets/d432ad71-e95f-4016-bbf5-733eb57c76f7" title="Overview of results page showing GOOD/BAD marking" /> </a> </p>
 <br>
