@@ -2,10 +2,21 @@
 
 Welcome. This platform enables you to contribute to the enhancement of the Glycan Image Extractor. Your curated submissions help refine our models and improve overall performance.
 
-This tool supports the extraction and annotation of glycan images from any open-source scientific research article, as well as from any PDF document you upload. Your contributions will help lay the foundation for our long-term vision of creating a unified, accessible repository of glycan images.
+This tool supports the extraction and annotation of glycan images from open-access scientific literature as well as user-uploaded PDF documents. Your contributions support the long-term goal of building a unified and accessible repository of glycan structures.
 This page includes **helpful hyperlinks**, **example images** and **step-by-step instructions** that will guide you through the process. You can also refer to the **FAQs** at the end for any questions you may have.
- 
-By following the three simple steps outlined below, you can contribute to our growing, community-curated repository of manually annotated glycan images. These annotations serve as the gold-standard training data for our YOLO model and play a crucial role in improving the accuracy and performance of Glycan Image Extractor.
+
+**Workflow Overview:**
+
+By following the three steps outlined below, you can contribute to our community-curated repository of manually annotated glycan images:
+
+1. **Review and label:** Mark each extracted glycan structure as **GOOD** or **BAD** based on the annotation quality.
+2. **Correct and Update:** Update the annotated PDF and the corresponding TSV file to reflect corrections and add any missing annotations.
+3. **Submit Curations:** Submit the finalized curated PDF and TSV files.
+
+These annotations serve as gold-standard training data for our YOLO model and are essential for improving the accuracy and performance of the Glycan Image Extractor.
+
+**Additional Guidance**
+
 
 For a more detailed explanation of edge cases along with visual explanation of each step discussed below, please refer to [[Illustrative Examples for Community Curation of Glycan Extraction from Manuscripts]]
 
@@ -13,7 +24,7 @@ For a more detailed explanation of edge cases along with visual explanation of e
 
 On the result page of your manuscript, you will look at a page displaying all the figures from the document, along with the corresponding extracted glycans, each presented and annotated individually (Fig a). You now mark each extracted glycan **GOOD/BAD** by clicking on the **green/red arrow** next to the corresponding glycan structure for correct/incorrect annotation (Fig b). 
 
-The detailed explanation on how to decide whether an annotation is extracted correctly can be found under [Step 1](Illustrative-Examples-for-Community-Curation-of-Glycan-Extraction-from-Manuscripts###Step-1:-Manually-Review-and-Validate-Annotated-Glycans)
+The detailed explanation on determining whether to mark annotations **GOOD/BAD** can be found under [Step 1.](Illustrative-Examples-for-Community-Curation-of-Glycan-Extraction-from-Manuscripts#step-1-manually-review-and-validate-annotated-glycans)
 
 <table>
   <tr>
@@ -23,7 +34,7 @@ The detailed explanation on how to decide whether an annotation is extracted cor
              src="https://github.com/user-attachments/assets/7b0dfe89-659a-401a-af4d-191200edaa1d"
              title="Overview of result page showing annotated glycans">
       </a><br>
-      <em>Annotated glycans overview</em>
+      <em>Fig a: Annotated glycans overview</em>
     </td>
     <td align="center">
       <a href="https://drive.google.com/file/d/17ZeW9VZuVAAX3NnSdsu416h4_2gG_mu0/view?usp=sharing" target="_blank">
@@ -31,7 +42,7 @@ The detailed explanation on how to decide whether an annotation is extracted cor
              src="https://github.com/user-attachments/assets/d432ad71-e95f-4016-bbf5-733eb57c76f7"
              title="Overview of results page showing GOOD/BAD marking">
       </a><br>
-      <em>GOOD/BAD marking interface</em>
+      <em>Fig b: GOOD/BAD marking interface</em>
     </td>
   </tr>
 </table>
