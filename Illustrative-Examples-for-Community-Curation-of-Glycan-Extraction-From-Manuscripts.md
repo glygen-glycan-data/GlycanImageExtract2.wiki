@@ -41,7 +41,7 @@ In short, any annotated image that is incomplete, misrepresented or have extra m
 
 ### Step 2: Download PDF, TSV and Fill in Missing Annotations
 
-- Raw Annotated PDF, TSV - [PDF](https://drive.google.com/file/d/1uD8PR2_ZySKSnfjTcqGG7kNzmqsKGaBE/view?usp=sharing), [TSV](https://drive.google.com/file/d/1G-pZtz5dSUNeG3sXyR3GcR3BGiUyf5BT/view?usp=sharing)
+- Raw Annotated PDF, TSV - [PDF](https://drive.google.com/file/d/1pGoQ_cc4u9CUoIWo5nAtHcbrcYdW0X_G/view?usp=sharing), [TSV](https://drive.google.com/file/d/1_1nffoQomTyu_nVwkrXtHJyr81ugGx9_/view?usp=sharing)
 
 - Corrected Annotated PDF, TSV - [PDF](https://drive.google.com/file/d/1Gw-u35zfOBT9IeYnZ0cqQ7u8Osftz7lv/view?usp=sharing), [TSV](https://docs.google.com/spreadsheets/d/136fOJ5s4ovpfrkS8Lmfm5n9ve8ckNJ6n/edit?usp=sharing&ouid=108189006406041623624&rtpof=true&sd=true)
 
@@ -106,11 +106,11 @@ A GIF below demonstrates this step.
              src="https://github.com/user-attachments/assets/e56d889e-4735-4186-aee1-ec1f7f261f9d"
              title="Selecting Rectangle Option in Tool Panel in Adobe Acrobat">
       </a><br>
-      <em>Fig. C. Selecting Rectangle Option in the Tool Panel in Adobe Acrobat</em>
+      <em>Fig. C. Selecting Rectangle Option in the Tool Panel <br>in Adobe Acrobat</em>
     </td>
     <td align="center">
       <a href="" target="_blank">
-        <img width="300" height="200"
+        <img width="400" height="300"
              src="https://github.com/user-attachments/assets/2e5dcd5f-653f-42aa-811b-1d27151c05ba"
              title="Drawing boundary for missed glycan">
       </a><br>
@@ -157,7 +157,7 @@ Continue with the next consecutive ID (e.g., G2.78).
 
 3. Update TSV file
 
-Finally, add the newly assigned ID to the TSV file (Fig. E) to ensure synchronization between annotations in both files.
+Finally, add the **newly assigned ID** to the **TSV** file (Fig. E) to ensure synchronization between annotations in both files.
 
 <div align="center">
 <table>
@@ -177,9 +177,9 @@ Finally, add the newly assigned ID to the TSV file (Fig. E) to ensure synchroniz
 
 __****4. Important Rule/Exception****__
 
-Certain types of glycans are more likely to be missed by the model, particularly those with only one or two linkages between monosaccharides (see Fig. F and Fig. G). These should be carefully reviewed and annotated by adding bounding boxes and assigning new IDs in the TSV file.
+Certain types of glycans are more likely to be missed by the model, particularly those with **only one or two linkages between monosaccharides** (see Fig. F and Fig. G). These should be carefully reviewed and annotated by adding bounding boxes and assigning new IDs in the TSV file.
 
-However, single monosaccharides without linkages should be ignored (no bounding box or TSV entry required).
+However, single monosaccharides **without** linkages should be **ignored** (no bounding box or TSV entry required).
 
 <div align="center">
 <table>
