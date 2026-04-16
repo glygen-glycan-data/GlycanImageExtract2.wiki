@@ -3,7 +3,7 @@
 Welcome. This platform enables you to contribute to the enhancement of the Glycan Image Extractor. Your curated submissions help refine our models and improve overall performance.
 
 This tool supports the extraction and annotation of glycan images from open-access scientific literature as well as user-uploaded PDF documents. Your contributions support the long-term goal of building a unified and accessible repository of glycan structures.
-This page includes **helpful hyperlinks**, **example images** and **step-by-step instructions** that will guide you through the process. You can also refer to the **FAQs** at the end for any questions you may have.
+This page includes **helpful hyperlinks**, **example images** and **step-by-step instructions** that will guide you through the process. You can also refer to the [FAQs](https://github.com/glygen-glycan-data/GlycanImageExtract2/wiki/Community-Curation-of-Glycan-Extraction-from-Manuscripts#frequently-asked-questions-faq) at the end for any questions you may have.
 
 **Workflow Overview:**
 
