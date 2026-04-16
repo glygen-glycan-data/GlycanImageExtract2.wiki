@@ -134,7 +134,7 @@ Continue with the next consecutive ID (e.g., G2.78).
   <tr>
     <td align="center">
       <a href="" target="_blank">
-        <img width="300" height="300"
+        <img width="300" height="260"
              src="https://github.com/user-attachments/assets/096f326b-4b9d-48c6-8a24-8e9af1b23625"
              title="Selecting "Open-Pop Up Note">
       </a><br>
