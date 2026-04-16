@@ -57,7 +57,7 @@ The detailed explanation on determining whether to mark annotations **GOOD/BAD**
 
 - Corrected Annotated PDF, TSV - [PDF](https://drive.google.com/file/d/1Gw-u35zfOBT9IeYnZ0cqQ7u8Osftz7lv/view?usp=sharing), [TSV](https://docs.google.com/spreadsheets/d/1n7PdbpFepQfO23xcZSBydfGyqFsUWfPb/edit?usp=sharing&ouid=108189006406041623624&rtpof=true&sd=true)
 
-We strongly recommend using Adobe Acrobat to edit and add annotations in the PDF. In this step, you will refine glycan annotations by correcting inaccurate boundaries and adding annotations for missed glycans in the provided PDF and TSV files.
+We strongly recommend using **Adobe Acrobat** to edit and add annotations in the PDF. In this step, you will refine glycan annotations by correcting inaccurate boundaries and adding annotations for missed glycans in the provided PDF and TSV files.
 
 <b>- Correction</b>: Adjust incorrectly placed boundaries to accurately enclose individual glycans.
 
