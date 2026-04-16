@@ -43,7 +43,7 @@ In short, any annotated image that is incomplete, misrepresented or have extra m
 
 - Raw Annotated PDF, TSV - [PDF](https://drive.google.com/file/d/1pGoQ_cc4u9CUoIWo5nAtHcbrcYdW0X_G/view?usp=sharing), [TSV](https://drive.google.com/file/d/1_1nffoQomTyu_nVwkrXtHJyr81ugGx9_/view?usp=sharing)
 
-- Corrected Annotated PDF, TSV - [PDF](https://drive.google.com/file/d/1Gw-u35zfOBT9IeYnZ0cqQ7u8Osftz7lv/view?usp=sharing), [TSV](https://docs.google.com/spreadsheets/d/1sY-o4K82o7N9IYr90d2kwh8-dP3bxIhx/edit?usp=sharing&ouid=108189006406041623624&rtpof=true&sd=true)
+- Corrected Annotated PDF, TSV - [PDF](https://drive.google.com/file/d/1Gw-u35zfOBT9IeYnZ0cqQ7u8Osftz7lv/view?usp=sharing), [TSV](https://docs.google.com/spreadsheets/d/1n7PdbpFepQfO23xcZSBydfGyqFsUWfPb/edit?usp=sharing&ouid=108189006406041623624&rtpof=true&sd=true)
 
 We strongly recommend using Adobe Acrobat to edit and add annotations in the PDF. In this step, you will refine image boundaries by correcting any appear incomplete, misaligned or insufficient, and additionally add rectangles around any glycan images that were missed by the model. This step can be sub-divided into two parts: **Correction** and **Addition**.
 
@@ -205,4 +205,6 @@ However, single monosaccharides **without** linkages should be **ignored** (no b
 </div>
 <br>
 
+### Step 3: Submit Corrected PDF, TSV
 
+As the final step, you now submit your **PDF** and the **corresponding updated TSV** file via email to **nje@georgetown.edu**
