@@ -67,7 +67,7 @@ We strongly recommend using Adobe Acrobat to edit and add annotations in the PDF
 
 The example below demonstrates both **correction** and **addition**: a glycan **missed** by the model is **identified**, and some red rectangles are incorrectly placed, with **boundaries overlapping** between two distinct glycans (Fig. A). The corrected boundaries are shown in Fig. B. The new boundary added has a new unique ID for the glycan which is updated in the TSV as well (Fig. C.) 
 
-A more detailed explanation on how to edit and add boundaries, as well as adding unique IDs to glycans are explained in [Step 2.](IIllustrative-Examples-for-Community-Curation-of-Glycan-Extraction-from-Manuscripts#step-2-download-pdf-tsv-and-fill-in-missing-annotations) 
+A more detailed explanation on how to edit and add boundaries, as well as adding unique IDs to glycans are explained in [Step 2.](https://github.com/glygen-glycan-data/GlycanImageExtract2/wiki/Illustrative-Examples-for-Community-Curation-of-Glycan-Extraction-From-Manuscripts#step-2-download-pdf-tsv-and-fill-in-missing-annotations) 
 
 <div align="center">
 <table>
