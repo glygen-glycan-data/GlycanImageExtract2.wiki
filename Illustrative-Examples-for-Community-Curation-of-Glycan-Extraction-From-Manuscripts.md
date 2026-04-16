@@ -1,5 +1,7 @@
 This page provides a collection of example cases, accompanied by detailed explanations and clearly defined do’s and don’ts for each step outlined in the _Community Curation of Glycan Extraction From Manuscripts_ page. These examples are intended to serve as practical references to help you navigate ambiguous scenarios, make informed annotation decisions, and identify and annotate glycans that may have been missed during the initial extraction process.
 
+If you have any questions, you can refer to our [FAQ.](https://github.com/glygen-glycan-data/GlycanImageExtract2/wiki/Community-Curation-of-Glycan-Extraction-from-Manuscripts#frequently-asked-questions-faq)
+
 ### Step 1: Manually Review and Validate Annotated Glycans
 
 **Marking extracted glycan structures GOOD/BAD**
