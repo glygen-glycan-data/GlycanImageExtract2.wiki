@@ -134,7 +134,7 @@ Continue with the next consecutive ID (e.g., G2.78).
   <tr>
     <td align="center">
       <a href="" target="_blank">
-        <img width="190" height="200"
+        <img width="300" height="300"
              src="https://github.com/user-attachments/assets/096f326b-4b9d-48c6-8a24-8e9af1b23625"
              title="Selecting "Open-Pop Up Note">
       </a><br>
@@ -142,7 +142,7 @@ Continue with the next consecutive ID (e.g., G2.78).
     </td>
     <td align="center">
       <a href="" target="_blank">
-        <img width="300" height="200"
+        <img width="400" height="250"
              src="https://github.com/user-attachments/assets/22eab85b-13f2-454f-ac5c-a2be1ae0d603"
              title="Assigning a new ID for missed glycan">
       </a><br>
