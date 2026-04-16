@@ -24,7 +24,7 @@ For a more detailed explanation of edge cases along with visual explanation of e
 
 On the results page of your job submission, you will see all figures extracted from the document, along with their corresponding extracted glycans, each presented and annotated individually (Fig a). You now mark each extracted glycan **GOOD/BAD** by clicking on the **green/red arrow** next to the corresponding glycan structure for correct/incorrect annotation (Fig b). 
 
-The detailed explanation on determining whether to mark annotations **GOOD/BAD** can be found under [Step 1.](Illustrative-Examples-for-Community-Curation-of-Glycan-Extraction-from-Manuscripts#step-1-manually-review-and-validate-annotated-glycans)
+The detailed explanation on determining whether to mark annotations **GOOD/BAD** can be found under [Step 1.](https://github.com/glygen-glycan-data/GlycanImageExtract2/wiki/Illustrative-Examples-for-Community-Curation-of-Glycan-Extraction-From-Manuscripts#step-1-manually-review-and-validate-annotated-glycans)
 
 <div align="center">
 <table>
