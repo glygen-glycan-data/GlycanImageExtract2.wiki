@@ -22,10 +22,11 @@ For a more detailed explanation of edge cases along with visual explanation of e
 
 **Step 1: Manually Review and Validate Annotated Glycans**
 
-On the result page of your manuscript, you will look at a page displaying all the figures from the document, along with the corresponding extracted glycans, each presented and annotated individually (Fig a). You now mark each extracted glycan **GOOD/BAD** by clicking on the **green/red arrow** next to the corresponding glycan structure for correct/incorrect annotation (Fig b). 
+On the results page of your job submission, you will see all figures extracted from the document, along with their corresponding extracted glycans, each presented and annotated individually (Fig a). You now mark each extracted glycan **GOOD/BAD** by clicking on the **green/red arrow** next to the corresponding glycan structure for correct/incorrect annotation (Fig b). 
 
 The detailed explanation on determining whether to mark annotations **GOOD/BAD** can be found under [Step 1.](Illustrative-Examples-for-Community-Curation-of-Glycan-Extraction-from-Manuscripts#step-1-manually-review-and-validate-annotated-glycans)
 
+<div align="center">
 <table>
   <tr>
     <td align="center">
@@ -34,7 +35,7 @@ The detailed explanation on determining whether to mark annotations **GOOD/BAD**
              src="https://github.com/user-attachments/assets/7b0dfe89-659a-401a-af4d-191200edaa1d"
              title="Overview of result page showing annotated glycans">
       </a><br>
-      <em>Fig a: Annotated glycans overview</em>
+      <em>Fig a: Result page showing annotated glycans</em>
     </td>
     <td align="center">
       <a href="https://drive.google.com/file/d/17ZeW9VZuVAAX3NnSdsu416h4_2gG_mu0/view?usp=sharing" target="_blank">
@@ -46,9 +47,59 @@ The detailed explanation on determining whether to mark annotations **GOOD/BAD**
     </td>
   </tr>
 </table>
+</div>
 <br>
 
 
 **Step 2: Download PDF, TSV and Fill in Missing Annotations**
 
-We will use this [annotated PDF](https://drive.google.com/file/d/1uD8PR2_ZySKSnfjTcqGG7kNzmqsKGaBE/view?usp=sharing) and its [corresponding TSV file](https://drive.google.com/file/d/1G-pZtz5dSUNeG3sXyR3GcR3BGiUyf5BT/view?usp=sharing) as an example to correct boundaries, add annotations, and update the TSV file you have downloaded. You may need to open the example PDF in a dedicated PDF reader (such as Adobe Acrobat) to view the comments and make additional annotations, including boundary corrections where necessary. The corrected PDF and TSV files are also available for reference via the following links: Corrected PDF and Corrected TSV.
+- Raw Annotated PDF, TSV - [PDF](https://drive.google.com/file/d/1pGoQ_cc4u9CUoIWo5nAtHcbrcYdW0X_G/view?usp=sharing), [TSV](https://drive.google.com/file/d/1_1nffoQomTyu_nVwkrXtHJyr81ugGx9_/view?usp=sharing)
+
+- Corrected Annotated PDF, TSV - [PDF](https://drive.google.com/file/d/1Gw-u35zfOBT9IeYnZ0cqQ7u8Osftz7lv/view?usp=sharing), [TSV](https://docs.google.com/spreadsheets/d/1n7PdbpFepQfO23xcZSBydfGyqFsUWfPb/edit?usp=sharing&ouid=108189006406041623624&rtpof=true&sd=true)
+
+We strongly recommend using Adobe Acrobat to edit and add annotations in the PDF. In this step, you will refine glycan annotations by correcting inaccurate boundaries and adding annotations for missed glycans in the provided PDF and TSV files.
+
+<b>- Correction</b>: Adjust incorrectly placed boundaries to accurately enclose individual glycans.
+
+<b>- Addition</b>: Identify missed glycans, draw new boundaries, assign unique IDs, and update the TSV file accordingly.
+
+       Note: Glycans with one or two linkages are commonly missed and should be annotated. Single monosaccharides without linkages should be ignored.
+
+The example below demonstrates both **correction** and **addition**: a glycan **missed** by the model is **identified**, and some red rectangles are incorrectly placed, with **boundaries overlapping** between two distinct glycans (Fig. A). The corrected boundaries are shown in Fig. B. The new boundary added has a new unique ID for the glycan which is updated in the TSV as well (Fig. C.) 
+
+A more detailed explanation on how to edit and add boundaries, as well as adding unique IDs to glycans are explained in [Step 2.](Illustrative-Examples-for-Community-Curation-of-Glycan-Extraction-from-Manuscripts#step-2-download-PDF,-TSV-and-Fill-in-Missing-Annotations)
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center">
+      <a href="" target="_blank">
+        <img width="300" height="200"
+             src="https://github.com/user-attachments/assets/ade5f61c-c7a0-494b-abea-de6398fefd72"
+             title="Arrows highlighting glycans with incorrect and missing boundaries">
+      </a><br>
+      <em>Fig. A. Annotated glycans with incorrect and missing boundaries</em>
+    </td>
+    <td align="center">
+      <a href="" target="_blank">
+        <img width="300" height="200"
+             src="https://github.com/user-attachments/assets/87dac807-785b-4914-982d-f7153b6ae333"
+             title="Corrected and Added boundaries">
+      </a><br>
+      <em>Fig. B. Corrected and Added boundaries</em>
+    </td>
+    <td align="center">
+      <a href="" target="_blank">
+        <img width="290" height="200"
+             src="https://github.com/user-attachments/assets/bfbf4fd6-0921-452f-8691-afb22e539840"
+             title="Adding the new ID in the TSV file">
+      </a><br>
+      <em>Fig. C. Adding the new ID in the TSV file</em>
+   </td>
+</table>
+</div>
+<br>
+
+**Step 3: Submit Corrected PDF, TSV**
+
+As the final step, you now submit your **PDF** and the **corresponding updated TSV** file via email to **nje@georgetown.edu**
