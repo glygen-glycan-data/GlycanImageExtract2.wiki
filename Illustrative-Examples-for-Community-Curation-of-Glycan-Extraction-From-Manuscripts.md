@@ -41,13 +41,13 @@ In short, any annotated image that is incomplete, misrepresented or have extra m
 
 ### Step 2: Download PDF, TSV and Fill in Missing Annotations
 
-- Raw Annotated PDF, TSV - (PDF)[], (TSV)[]
+- Raw Annotated PDF, TSV - (PDF)[https://drive.google.com/file/d/1uD8PR2_ZySKSnfjTcqGG7kNzmqsKGaBE/view?usp=sharing], (TSV)[https://drive.google.com/file/d/1G-pZtz5dSUNeG3sXyR3GcR3BGiUyf5BT/view?usp=sharing]
 
-- Corrected Annotated PDF, TSV - (PDF)[], (TSV)[]
+- Corrected Annotated PDF, TSV - (PDF)[], (TSV)[https://docs.google.com/spreadsheets/d/136fOJ5s4ovpfrkS8Lmfm5n9ve8ckNJ6n/edit?usp=sharing&ouid=108189006406041623624&rtpof=true&sd=true]
 
 We strongly recommend using Adobe Acrobat to edit and add annotations in the PDF. In this step, you will refine image boundaries by correcting any appear incomplete, misaligned or insufficient, and additionally add rectangles around any glycan images that were missed by the model. This step can be sub-divided into two parts: **Correction** and **Addition**.
 
-*Part 1: Correction*
+<i><b>Part 1: Correction</b></i>
 
 Your annotated PDF with all the comments, will look like the following image, in Adobe Acrobat:
 <p align = "center">
@@ -90,7 +90,7 @@ To correct a boundary, click on the incorrect red rectangle and adjust it by dra
 <a href="" target="_blank"> <img width="450" height="270" alt="image" src="https://github.com/user-attachments/assets/9c791472-6280-49f7-8ded-541aaaa9dc91" title="GIF showing how to correct boundary" /> </a> </p>
 <br>
 
-*Part 2: Addition*
+<i><b>Part 2: Addition</i></b>
 
 1. Draw the boundary
 
@@ -104,17 +104,17 @@ A GIF below demonstrates this step.
       <a href="" target="_blank">
         <img width="150" height="300"
              src="https://github.com/user-attachments/assets/e56d889e-4735-4186-aee1-ec1f7f261f9d"
-             title="Tool Panel in Adobe Acrobat">
+             title="Selecting Rectangle Option in Tool Panel in Adobe Acrobat">
       </a><br>
-      <em>Fig. C. Tool Panel in Adobe Acrobat - Selecting Rectangle Option</em>
+      <em>Fig. C. Selecting Rectangle Option in the Tool Panel in Adobe Acrobat</em>
     </td>
     <td align="center">
       <a href="" target="_blank">
         <img width="300" height="200"
              src="https://github.com/user-attachments/assets/2e5dcd5f-653f-42aa-811b-1d27151c05ba"
-             title="Drawing boundaries">
+             title="Drawing boundary for missed glycan">
       </a><br>
-      <em>GIF: Drawing boundaries</em>
+      <em>GIF: Drawing boundary for missed glycan</em>
     </td>
   </tr>
 </table>
@@ -168,12 +168,41 @@ Finally, add the newly assigned ID to the TSV file (Fig. E) to ensure synchroniz
              src="https://github.com/user-attachments/assets/bfbf4fd6-0921-452f-8691-afb22e539840"
              title="Adding the new ID in the TSV file">
       </a><br>
-      <em>Fig. E. Adding the new ID in the TSV file"</em>
+      <em>Fig. E. Adding the new ID in the TSV file</em>
   </tr>
 </table>
 </div>
 <br>
 
 
+__****4. Important Rule/Exception****__
+
+Certain types of glycans are more likely to be missed by the model, particularly those with only one or two linkages between monosaccharides (see Fig. F and Fig. G). These should be carefully reviewed and annotated by adding bounding boxes and assigning new IDs in the TSV file.
+
+However, single monosaccharides without linkages should be ignored (no bounding box or TSV entry required).
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center">
+      <a href="" target="_blank">
+        <img width="290" height="200"
+             src="https://github.com/user-attachments/assets/586f8c8f-faf1-4b36-8863-9bb907509707"
+             title="Boundary Annotation for Missed Single- and Double-Link Glycans">
+      </a><br>
+      <em>Fig. F. Boundary Annotation for Missed Single- and <br>Double-Link Glycans (Red rectangles)</em>
+    </td>
+    <td align="center">
+      <a href="" target="_blank">
+        <img width="400" height="200"
+             src="https://github.com/user-attachments/assets/ac699e2d-f31e-48ae-a7d1-37da4c4b9ab9"
+             title="Updating new IDs in the TSV file">
+      </a><br>
+      <em>Fig. G. Updating new IDs in the TSV file</em>
+    </td>
+  </tr>
+</table>
+</div>
+<br>
 
 
