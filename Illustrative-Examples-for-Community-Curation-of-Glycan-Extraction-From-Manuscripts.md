@@ -1,6 +1,6 @@
 This page provides a collection of example cases, accompanied by detailed explanations and clearly defined do’s and don’ts for each step outlined in the _Community Curation of Glycan Extraction From Manuscripts_ page. These examples are intended to serve as practical references to help you navigate ambiguous scenarios, make informed annotation decisions, and identify and annotate glycans that may have been missed during the initial extraction process.
 
-**Step 1: Manually Review and Validate Annotated Glycans**
+### Step 1: Manually Review and Validate Annotated Glycans
 
 **Marking extracted glycan structures GOOD/BAD**
 
@@ -38,4 +38,142 @@ For any incorrect annotations such as missing a few monosaccharides or a branch 
 <br> 
 
 In short, any annotated image that is incomplete, misrepresented or have extra monosaccharides are to be marked **BAD**.
+
+### Step 2: Download PDF, TSV and Fill in Missing Annotations
+
+- Raw Annotated PDF, TSV - (PDF)[], (TSV)[]
+
+- Corrected Annotated PDF, TSV - (PDF)[], (TSV)[]
+
+We strongly recommend using Adobe Acrobat to edit and add annotations in the PDF. In this step, you will refine image boundaries by correcting any appear incomplete, misaligned or insufficient, and additionally add rectangles around any glycan images that were missed by the model. This step can be sub-divided into two parts: **Correction** and **Addition**.
+
+*Part 1: Correction*
+
+Your annotated PDF with all the comments, will look like the following image, in Adobe Acrobat:
+<p align = "center">
+<a href="" target="_blank"> <img width="514" height="304" alt="image" src="https://github.com/user-attachments/assets/86d74404-d31b-48d5-b87c-9557fb985d80" title="Overview of annotated PDF with comments in Adobe Acrobat" /> </a> </p>
+<br>
+
+Green rectangles indicate glycans marked as **GOOD** in Step 1, while red rectangles indicate those marked as **BAD**. Review the glycans within red rectangles and correct their boundaries where necessary.
+
+The example below demonstrates both **correction** and **addition**: a glycan missed by the model is identified, and some red rectangles are incorrectly placed, with boundaries overlapping between two distinct glycans (Fig. A). The corrected boundaries are shown in Fig. B.
+
+To see how boundary correction is performed in Adobe, refer to the GIF after the images.
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center">
+      <a href="" target="_blank">
+        <img width="300" height="200"
+             src="https://github.com/user-attachments/assets/ade5f61c-c7a0-494b-abea-de6398fefd72"
+             title="Arrows highlighting glycans with incorrect boundaries">
+      </a><br>
+      <em>Fig. A. Annotated glycans with incorrect boundaries</em>
+    </td>
+    <td align="center">
+      <a href="" target="_blank">
+        <img width="300" height="200"
+             src="https://github.com/user-attachments/assets/87dac807-785b-4914-982d-f7153b6ae333"
+             title="Corrected boundaries">
+      </a><br>
+      <em>Fig. B. Corrected boundaries</em>
+    </td>
+  </tr>
+</table>
+</div>
+<br>
+
+To correct a boundary, click on the incorrect red rectangle and adjust it by dragging its edges so that it surrounds only the relevant glycan, without overlapping adjacent structures. If possible, include a small margin around the glycan while ensuring that only the glycan remains within the box. The GIF below demonstrates this process.
+
+<p align = "center">
+<a href="" target="_blank"> <img width="450" height="270" alt="image" src="https://github.com/user-attachments/assets/9c791472-6280-49f7-8ded-541aaaa9dc91" title="GIF showing how to correct boundary" /> </a> </p>
+<br>
+
+*Part 2: Addition*
+
+1. Draw the boundary
+
+On the left toolbar in Adobe Acrobat, select the tool represented by a pencil-like scribble and choose the **Rectangle** option (Fig. C). Draw a rectangle around the missed glycan.
+A GIF below demonstrates this step.
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center">
+      <a href="" target="_blank">
+        <img width="150" height="300"
+             src="https://github.com/user-attachments/assets/e56d889e-4735-4186-aee1-ec1f7f261f9d"
+             title="Tool Panel in Adobe Acrobat">
+      </a><br>
+      <em>Fig. C. Tool Panel in Adobe Acrobat - Selecting Rectangle Option</em>
+    </td>
+    <td align="center">
+      <a href="" target="_blank">
+        <img width="300" height="200"
+             src="https://github.com/user-attachments/assets/2e5dcd5f-653f-42aa-811b-1d27151c05ba"
+             title="Drawing boundaries">
+      </a><br>
+      <em>GIF: Drawing boundaries</em>
+    </td>
+  </tr>
+</table>
+</div>
+<br>
+
+
+2. Add annotation ID
+
+Right-click on the newly drawn rectangle and select **“Open Pop-Up Note”** (Fig. D). This opens a comment box where you can assign a new ID for the boundary and click **"Post"** (see GIF). The ID should follow the format **"id: GX.Y"** where X is the fig number and Y is the **unique glycan index**. The latter should not overlap with existing IDs generated by the Glycan Image Extractor tool. 
+
+To check this, refer the TSV file for the last assigned ID for the corresponding figure (e.g., Figure 2).
+Continue with the next consecutive ID (e.g., G2.78).
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center">
+      <a href="" target="_blank">
+        <img width="190" height="200"
+             src="https://github.com/user-attachments/assets/096f326b-4b9d-48c6-8a24-8e9af1b23625"
+             title="Selecting "Open-Pop Up Note">
+      </a><br>
+      <em>Fig. D. Selecting "Open-Pop Up Note"</em>
+    </td>
+    <td align="center">
+      <a href="" target="_blank">
+        <img width="300" height="200"
+             src="https://github.com/user-attachments/assets/22eab85b-13f2-454f-ac5c-a2be1ae0d603"
+             title="Assigning a new ID for missed glycan">
+      </a><br>
+      <em>GIF: Assigning a new ID for missed glycan</em>
+    </td>
+  </tr>
+</table>
+</div>
+<br>
+
+
+
+3. Update TSV file
+
+Finally, add the newly assigned ID to the TSV file (Fig. E) to ensure synchronization between annotations in both files.
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center">
+      <a href="" target="_blank">
+        <img width="390" height="300"
+             src="https://github.com/user-attachments/assets/bfbf4fd6-0921-452f-8691-afb22e539840"
+             title="Adding the new ID in the TSV file">
+      </a><br>
+      <em>Fig. E. Adding the new ID in the TSV file"</em>
+  </tr>
+</table>
+</div>
+<br>
+
+
+
 
