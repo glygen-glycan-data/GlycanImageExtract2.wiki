@@ -67,9 +67,9 @@ To see how boundary correction is performed in Adobe, refer to the GIF after the
       <a href="" target="_blank">
         <img width="300" height="200"
              src="https://github.com/user-attachments/assets/ade5f61c-c7a0-494b-abea-de6398fefd72"
-             title="Arrows highlighting glycans with incorrect boundaries">
+             title="Arrows highlighting glycans with incorrect and missing boundaries">
       </a><br>
-      <em>Fig. A. Annotated glycans with incorrect boundaries</em>
+      <em>Fig. A. Annotated glycans with incorrect and missing boundaries</em>
     </td>
     <td align="center">
       <a href="" target="_blank">
