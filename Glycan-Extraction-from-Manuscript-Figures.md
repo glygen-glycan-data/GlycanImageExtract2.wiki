@@ -1,20 +1,29 @@
-### Choose how to Submit your Manuscript
- 
-[You will see three options on the page](url). Pick one; after you **submit your manuscript** you will be redirected to the **results page** where you will be able to view all your latest submissions.
-
-| Option | When to use it | What to do |
-|--------|----------------|------------|
-| **PubMed ID** | Article is open-access; you have the PubMed ID | Paste the PubMed ID in the input box → **Submit** |
-| **Upload PDF** | File is on your computer, or not open-access / no URL | Drag-and-drop or browse to select the file → **Submit** *(most reliable option)* |
-| **Paste URL** | You have a direct URL to the Manuscript (is not behind a paywall) | paste the URL into the input box → **Submit** |
+## Glycan Extraction Tool
+The [Tool](https://extractor.glyomics.org/) is a web-based platform for extracting glycan information from scientific manuscripts. This platform is designed to support researchers with a consistent and efficient glycan extraction and analysis workflow.
 
 
-### Results Page
+## Submit a Manuscript
+The platform provides three submission methods. Select the option that best matches the available source material.
 
-After **Submit**, you’re redirected to the **Results** page (displaying a table of submissions) which indicates the status of all the jobs submitted so far. You can click on any job to view the glycans extracted by the tool.
+#### 1) **PubMed ID**
+Use when the manuscript is [open access](https://pmc.ncbi.nlm.nih.gov/tools/openftlist/) and a PubMed record is available.  
+**Procedure:** Enter the PubMed ID and select **Submit**.
+#### 2) **Upload File**
+Use when the manuscript file is available locally.  
+**Procedure:** Drag and drop the file (or browse to select it), then select **Submit**.
+#### 3) **Paste URL**
+Use when a **public URL** to the manuscript is available.  
+**Procedure:** Enter the URL and select **Submit**.
 
+**Best practice:** For non-open-access articles, **Upload File** is recommended.
+
+## View Submissions
+After submission, the application redirects to the **Results** page.
+
+On this page, users can:
+- View all submitted jobs
+- Check the current processing status of each job
+- Open a specific job to review extracted glycans
 
 <img width="1029" height="493" alt="submissions_page" src="https://github.com/user-attachments/assets/32fb6bd6-72e9-4cf0-b3c5-3b9bc31427f8" />
-
-
  
