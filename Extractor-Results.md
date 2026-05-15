@@ -1,4 +1,4 @@
-## Extractor Results
+
 Once the extractor analysis is complete, the glycan extraction results are rendered. A manuscript citation, if available, is shown at the top of the page, then each figure extracted from the manuscript, or image submitted, is shown, with a figure caption, if available. Glycans identified in the figure or image are then analyzed to extract their semantics and shown below the figure or image. 
 
 ### Figure / Image Display
