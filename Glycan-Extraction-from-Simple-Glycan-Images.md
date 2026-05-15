@@ -2,4 +2,4 @@
 Simple glycan images, usually from a website or other glycan data-resource, can be submitted by file upload or public URL. These images are expected to contain a single glycan, on a clean background. No glycan finding step is carried out and no extraneous lines or symbols are removed. Such images are generally available at a public URL. No citation or figure captions are available for simple glycan image submissions, and annotated PDFs and results TSV files are not available.
 
 ### Results
-After each submission, a table of recently submitted jobs is shown. Multiple extractor jobs can be submitted, one after the other, with each job queued and executed in turn. Executing extractor jobs show analysis progress. Click on the filename in the Results column to see the [[extractor results|Extractor Results].
+After each submission, a table of recently submitted jobs is shown. Multiple extractor jobs can be submitted, one after the other, with each job queued and executed in turn. Executing extractor jobs show analysis progress. Click on the filename in the Results column to see the [[extractor results|Extractor Results]].
