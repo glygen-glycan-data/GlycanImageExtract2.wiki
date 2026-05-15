@@ -6,7 +6,6 @@ How to:
 * [[extract glycans from simple glycan images|Glycan Extraction from Simple Glycan Images]]
 * [[view extracted glycan results|View Extracted Glycan Results]]
 * [[curate glycan extraction to improve the models|Community Curation of Glycan Extraction from Manuscripts]]
-* [[self-contained docker-compose installation|]]
 <br>
 
 Guides/Illustrative Examples:
