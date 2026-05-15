@@ -19,7 +19,7 @@ Once monosaccharides, topological linkages, and the reducing-end monosaccharide 
 
 If the glycan can be reconstructed as a IUPAC sequence, it is then searched in GlyTouCan to determine whether it has been previously registered. If so, the GlyTouCan accession and the associated WURCS sequence is associated with the glycan. The reconstructed glycan image is shown, along with the GlyTouCan accession, if available, and the IUPAC sequence, WURCS sequence, if available, and a link to the GNOme structure browser. 
 
-The GNOme structure browser link can be used to quickly find the glycan structure, if an IUPAC sequence could not be constructed; to find a similar glycan that is registered in GlyTouCan, if the sequence could not be found; or to resolve glycan linkage information, which cannot currently be extracted.
+The GNOme structure browser link can be used to quickly find the glycan structure, if an IUPAC sequence could not be constructed; to find a similar glycan that is registered in GlyTouCan, if the sequence could not be found; to find glycans with additional undertermined linkage monosaccharides; or to resolve glycan linkage information, which cannot currently be extracted.
 
 
 
