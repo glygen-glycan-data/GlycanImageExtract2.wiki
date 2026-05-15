@@ -13,7 +13,7 @@ In the figure or image display, identified glycans are numbered and clickable, a
 
 Each glycan identified in the figure or image is extracted and analyzed to identify monosaccharides, topological linkages, and the reducing-end monosaccharide. 
 
-<p align="center"><A href="https://extractor.glyomics.org/result/mgi4#glycan-0-17"><img width="1082" height="519" alt="image" src="https://github.com/user-attachments/assets/f6eb7cab-242e-46a8-9b5d-f75c638ef03b" /></A></p>
+<p align="center"><A href="https://extractor.glyomics.org/result/mgi4#glycan-0-17"><img width="600" alt="image" src="https://github.com/user-attachments/assets/f6eb7cab-242e-46a8-9b5d-f75c638ef03b" /></A></p>
 
 Once monosaccharides, topological linkages, and the reducing-end monosaccharide are identified, the glycan is reconstructed, if possible. If no valid reconstruction is possible due to inconsistencies between the identified monosaccharides and linkages, or if the reducing-end could not be identified, then just the glycan composition is provided. Note too that the extracted glycan is first cleaned up, with extra lines or annotations removed, before monosaccharides, topological linkages, and the reducing-end monosaccharide are identified, which can sometimes remove important information, such as the undetermined linkage parts of undetermined structures. For undetermined structures, only the determined part of the structure undergoes semantics extraction. 
 
