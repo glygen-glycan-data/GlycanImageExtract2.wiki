@@ -1,29 +1,12 @@
-## Glycan Extraction Tool
-The [Tool](https://extractor.glyomics.org/) is a web-based platform for extracting glycan information from scientific manuscripts. This platform is designed to support researchers with a consistent and efficient glycan extraction and analysis workflow.
-
-
-## Submit a Manuscript
-The platform provides three submission methods. Select the option that best matches the available source material.
+## Manuscript submission
+Manuscripts can be submitted as a PDF, by file upload or public URL, or by PubMed ID. The submission methods have different strengths and weaknesses, described below. 
 
 #### 1) **PubMed ID**
-Use when the manuscript is [open access](https://pmc.ncbi.nlm.nih.gov/tools/openftlist/) and a PubMed record is available.  
-**Procedure:** Enter the PubMed ID and select **Submit**.
-#### 2) **Upload File**
-Use when the manuscript file is available locally.  
-**Procedure:** Drag and drop the file (or browse to select it), then select **Submit**.
-#### 3) **Paste URL**
-Use when a **public URL** to the manuscript is available.  
-**Procedure:** Enter the URL and select **Submit**.
+PubMed ID manuscript submission is available for [open access](https://pmc.ncbi.nlm.nih.gov/tools/openftlist/) manuscripts in [PubMed Central](https://pmc.ncbi.nlm.nih.gov/). PubMed ID manuscript submissions have reliably extracted figures, citations, and figure captions, but extractor annotated PDFs and results TSV files are not available. In some cases, extracted figures are lower resolution than the originals in the PDF manuscript.
 
-**Best practice:** For non-open-access articles, **Upload File** is recommended.
+#### 2) **PDF**
+PDF-based manuscript submission can be used by file upload or public URL for any manuscript. Journal sites generally do not provide a public URL for manuscript PDFs, so download first using your personal access credentials, and upload to the extractor. Pro tip: Use a readily identifiable filename for the PDF so that you can pick it out of the results later. PDF-based manuscript submissions can sometimes fail to extract figures reliably, and citations and figure captions are best effort. PDF-based manuscript submission results provide extractor annotated PDFs and results TSV files for curation of the results and improvement of the extractor deep-learning models. 
 
-## View Submissions
-After submission, the application redirects to the **Results** page.
+After each manuscript is submitted, a table of recently submitted jobs is shown. Multiple extractor jobs can be submitted, one after the other, with each job queued and executed in turn. Executing extractor jobs show progress through the manuscript. Click on the filename in the Results column to see the extractor results for a specific manuscript. 
 
-On this page, users can:
-- View all submitted jobs
-- Check the current processing status of each job
-- Open a specific job to review extracted glycans
-
-<img width="1029" height="493" alt="submissions_page" src="https://github.com/user-attachments/assets/32fb6bd6-72e9-4cf0-b3c5-3b9bc31427f8" />
  
