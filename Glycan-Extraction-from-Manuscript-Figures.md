@@ -1,4 +1,4 @@
-## Manuscript submission
+## Manuscript Submission
 Manuscripts can be submitted as a PDF, by file upload or public URL, or by PubMed ID. The submission methods have different strengths and weaknesses, described below. 
 
 #### 1) **PubMed ID**
