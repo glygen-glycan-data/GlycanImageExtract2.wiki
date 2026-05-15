@@ -1,7 +1,7 @@
 ## Manuscript Submission
 Manuscripts can be submitted as a PDF, by file upload or public URL, or by PubMed ID. The submission methods have different strengths and weaknesses, described below. 
 
-### PubMed ID
+#### PubMed ID
 PubMed ID manuscript submission is available for [open access](https://pmc.ncbi.nlm.nih.gov/tools/openftlist/) manuscripts in [PubMed Central](https://pmc.ncbi.nlm.nih.gov/). PubMed ID manuscript submissions have reliably extracted figures, citations, and figure captions, but extractor annotated PDFs and results TSV files are not available. In some cases, extracted figures are lower resolution than the originals in the PDF manuscript.
 
 #### PDF
