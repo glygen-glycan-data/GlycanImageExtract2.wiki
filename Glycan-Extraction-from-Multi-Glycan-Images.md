@@ -1,0 +1,4 @@
+## Multi-Glycan Image submission
+Multi-glycan images, usually a figure from a manuscript, can be submitted by file upload or public URL. These are analyzed using the same process as manuscript figures, so this is a good choice when only one figure has glycans, or if the PDF-based figure extraction is not reliable. Manuscript figures are sometimes available as images via a public URL from the PubMed record or for download from the Journal's site. No citation or figure captions are available for Multi-glycan image submissions, and annotated PDFs and results TSV files are not available. 
+
+After each submission, a table of recently submitted jobs is shown. Multiple extractor jobs can be submitted, one after the other, with each job queued and executed in turn. Executing extractor jobs show analysis progress. Click on the filename in the Results column to see the extractor results.
