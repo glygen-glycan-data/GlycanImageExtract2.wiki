@@ -9,7 +9,7 @@ Figure 1 from [Krištić J, et al. (2018)](https://pubmed.ncbi.nlm.nih.gov/29632
 
 In the figure or image display, identified glycans are numbered and clickable, allowing them to be located below the figure or image. 
 
-#### Extracted Glycans
+### Extracted Glycans
 
 Each glycan identified in the figure or image is extracted and analyzed to identify monosaccharides, topological linkages, and the reducing-end monosaccharide. 
 
@@ -21,5 +21,5 @@ If the glycan can be reconstructed as a IUPAC sequence, it is then searched in G
 
 The GNOme structure browser link can be used to quickly find the glycan structure, if an IUPAC sequence could not be constructed; to find a similar glycan that is registered in GlyTouCan, if the sequence could not be found; to find glycans with additional undertermined linkage monosaccharides; or to resolve glycan linkage information, which cannot currently be extracted.
 
-
+Finally, the red and green arrows make it possible to mark each extracted glycan as GOOD or BAD. These annotations are retained with the results and are reflected in the Annotated PDF and Results TSV, if available (PDF-based manuscript submission only). 
 
