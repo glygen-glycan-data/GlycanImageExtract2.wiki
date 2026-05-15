@@ -4,7 +4,7 @@ How to:
 * [[extract glycans from manuscript figures|Glycan Extraction from Manuscript Figures]]
 * [[extract glycans from multi-glycan images|Glycan Extraction from Multi-Glycan Images]]
 * [[extract glycans from simple glycan images|Glycan Extraction from Simple Glycan Images]]
-* [[view extracted glycan results|View Extracted Glycan Results]]
+* [[view extracted glycan results|Extractor Results]]
 * [[curate glycan extraction to improve the models|Community Curation of Glycan Extraction from Manuscripts]]
 <br>
 
