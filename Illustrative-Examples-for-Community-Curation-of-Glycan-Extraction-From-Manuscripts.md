@@ -8,7 +8,7 @@ If you have any questions, you can refer to our [FAQ.](https://github.com/glygen
 
 For all correct annotations as shown here, you can mark **GOOD/BAD** by clicking on the **green/red arrow** next to the corresponding image, respectively. This will result in the annotated pdf having green rectangles around correctly annotated images and red rectangles around incorrectly annotated images. You can do this multiple times, for both **GOOD/BAD** annotations which will be marked as +2, +3, or -2, -3 respectively in the TSV file making it easier to differentiate between different types of **GOOD/BAD** annotations.
 <p align = "center">
-<a href="https://drive.google.com/file/d/17ZeW9VZuVAAX3NnSdsu416h4_2gG_mu0/view?usp=sharing" target="_blank"> <img width="314" height="304" alt="image" src="https://github.com/user-attachments/assets/d432ad71-e95f-4016-bbf5-733eb57c76f7" title="Overview of results page showing GOOD/BAD marking" /> </a> </p>
+<img width="314" height="304" alt="image" src="https://github.com/user-attachments/assets/d432ad71-e95f-4016-bbf5-733eb57c76f7" title="Overview of results page showing GOOD/BAD marking" /> </a> </p>
 <br>
 
 Here are a few more examples to show you **GOOD** glycan annotations, so that you can mark them correctly. 
@@ -16,8 +16,8 @@ Here are a few more examples to show you **GOOD** glycan annotations, so that yo
 
 | Image | Description |
 |-------|-------------|
-| <img src="https://github.com/user-attachments/assets/f5f999c5-ed36-4a6e-81eb-863e24922e6b" width="1000" title="Example of a GOOD annotation"> </a> | <div style="max-width:100px;">The additional branch containing four monosaccharides represents a separate glycan located very close to the main glycan and is correctly excluded in the extracted structure. This is evident because there are **no visible linkages connecting** the two structures. Thus, this is a **GOOD** annotation.</div> |
-| <a href="https://drive.google.com/file/d/1Dh-d9tAYbVUs1Lqwp7rpq_w-0Hrz4fvf/view?usp=sharing" target="_blank"> <img src="https://github.com/user-attachments/assets/06e0cd9a-11c2-4d2d-8451-442827590828" width="1000" title="Example of GOOD annotations"> </a> |<div style="max-width:100px;"> These structures are additional examples containing **only the main** glycan structure. Any additional accessory structure displayed alongside the main structure is **excluded**, including the images in the area **above the curly brackets**. Thus, this is a **GOOD annotation**. </div> |
+| <img src="https://github.com/user-attachments/assets/f5f999c5-ed36-4a6e-81eb-863e24922e6b" width="1000" title="Example of a GOOD annotation">| <div style="max-width:100px;">The additional branch containing four monosaccharides represents a separate glycan located very close to the main glycan and is correctly excluded in the extracted structure. This is evident because there are **no visible linkages connecting** the two structures. Thus, this is a **GOOD** annotation.</div> |
+| <img src="https://github.com/user-attachments/assets/06e0cd9a-11c2-4d2d-8451-442827590828" width="1000" title="Example of GOOD annotations"> |<div style="max-width:100px;"> These structures are additional examples containing **only the main** glycan structure. Any additional accessory structure displayed alongside the main structure is **excluded**, including the images in the area **above the curly brackets**. Thus, this is a **GOOD annotation**. </div> |
 <br> 
 
 <i>As a summary, a few things to keep in mind while marking annotated images as <b>GOOD</b> are:</i>  
@@ -32,11 +32,11 @@ For any incorrect annotations such as missing a few monosaccharides or a branch 
 
 | Image | Description |
 |-------|-------------|
-| <a href="https://drive.google.com/file/d/11-PKx1CK8SJI-DG8D6G8QY60z8fXlNkZ/view?usp=sharing" target = "_blank"> <img src="https://github.com/user-attachments/assets/0266f836-46a2-4db3-aeb1-2442c7297fa4" width="1000" title="Example of BAD annotations"> </a> | <div style="max-width:100px;">These glycan structures, even though identified correctly are not extracted as such. They are dis-figured and only contain the **number of each type of monosaccharide present**. Thus, this is a **BAD** annotation.</div> |
-| <a href="https://drive.google.com/file/d/1WhTXSN2W7vQEOqYyUJ4ib-AQ13CpLU6y/view?usp=sharing" target ="_blank"> <img src="https://github.com/user-attachments/assets/4a0c2e88-09cf-41e8-8297-fcc932e66e03" width="1000" title="Example of a BAD annotation"> </a> |<div style="max-width:100px;"> This glycan has a **missing blue square (N-acetylglucosamine)** in the middle of the extracted structure on the right. Thus, this is a **BAD** annotation. </div> |
-| <a href="https://drive.google.com/file/d/1Q8ZcjPBYdYwgEywMVUxRmlWCJuSNyLmN/view?usp=sharing" target="_blank"> <img src="https://github.com/user-attachments/assets/e6765ecf-1d4c-4493-88e7-b7b99de93269" width="1000" title="Example of a BAD annotation"> </a> | <div style="max-width:100px;"> This glycan has an **extra green circle (Mannose)** mistakenly taken from the area above the curly bracket, on the leftmost branch of the extracted structure. Thus, this is a **BAD** annotation. </div> |
-| <a href="https://drive.google.com/file/d/1Hihw4tHzb845sVD1Fw4MD1bAcP45djk2/view?usp=sharing" target="_blank"> <img src="https://github.com/user-attachments/assets/ab6f1c9a-577b-4764-a55b-a71da39117d2"  width="1000" title="Example of BAD annotations"> </a> | <div style="max-width:100px;"> These glycan structures have a **misrepresented blue square (GlcNAc)** – they are annotated as blue circles (Glucose) on the right. Thus, these are **BAD** annotations. </div> |
-| <a href="https://drive.google.com/file/d/1nysr2U7w2FpsB8ewzRB2JFS0686EXtfN/view?usp=sharing" target="_blank"> <img src="https://github.com/user-attachments/assets/89c80300-103f-4c53-9504-80be9a236b3a" width="1000" title="Example of a BAD annotation"> </a> | <div style="max-width:100px;"> This glycan has the **leftmost branch missing** on the extracted structure. Thus, this is a **BAD** annotation. </div> |
+| <img src="https://github.com/user-attachments/assets/0266f836-46a2-4db3-aeb1-2442c7297fa4" width="1000" title="Example of BAD annotations"> | <div style="max-width:100px;">These glycan structures, even though identified correctly are not extracted as such. They are dis-figured and only contain the **number of each type of monosaccharide present**. Thus, this is a **BAD** annotation.</div> |
+| <img src="https://github.com/user-attachments/assets/4a0c2e88-09cf-41e8-8297-fcc932e66e03" width="1000" title="Example of a BAD annotation"> |<div style="max-width:100px;"> This glycan has a **missing blue square (N-acetylglucosamine)** in the middle of the extracted structure on the right. Thus, this is a **BAD** annotation. </div> |
+| <img src="https://github.com/user-attachments/assets/e6765ecf-1d4c-4493-88e7-b7b99de93269" width="1000" title="Example of a BAD annotation"> | <div style="max-width:100px;"> This glycan has an **extra green circle (Mannose)** mistakenly taken from the area above the curly bracket, on the leftmost branch of the extracted structure. Thus, this is a **BAD** annotation. </div> |
+| <img src="https://github.com/user-attachments/assets/ab6f1c9a-577b-4764-a55b-a71da39117d2"  width="1000" title="Example of BAD annotations"> | <div style="max-width:100px;"> These glycan structures have a **misrepresented blue square (GlcNAc)** – they are annotated as blue circles (Glucose) on the right. Thus, these are **BAD** annotations. </div> |
+| <img src="https://github.com/user-attachments/assets/89c80300-103f-4c53-9504-80be9a236b3a" width="1000" title="Example of a BAD annotation"> | <div style="max-width:100px;"> This glycan has the **leftmost branch missing** on the extracted structure. Thus, this is a **BAD** annotation. </div> |
 <br> 
 
 In short, any annotated image that is incomplete, misrepresented or have extra monosaccharides are to be marked **BAD**.
@@ -53,7 +53,7 @@ We strongly recommend using Adobe Acrobat to edit and add annotations in the PDF
 
 Your annotated PDF with all the comments, will look like the following image, in Adobe Acrobat:
 <p align = "center">
-<a href="" target="_blank"> <img width="514" height="304" alt="image" src="https://github.com/user-attachments/assets/86d74404-d31b-48d5-b87c-9557fb985d80" title="Overview of annotated PDF with comments in Adobe Acrobat" /> </a> </p>
+<img width="514" height="304" alt="image" src="https://github.com/user-attachments/assets/86d74404-d31b-48d5-b87c-9557fb985d80" title="Overview of annotated PDF with comments in Adobe Acrobat" /> </p>
 <br>
 
 Green rectangles indicate glycans marked as **GOOD** in Step 1, while red rectangles indicate those marked as **BAD**. Review the glycans within red rectangles and correct their boundaries where necessary.
@@ -66,19 +66,17 @@ To see how boundary correction is performed in Adobe, refer to the GIF after the
 <table>
   <tr>
     <td align="center">
-      <a href="" target="_blank">
         <img width="300" height="200"
              src="https://github.com/user-attachments/assets/ade5f61c-c7a0-494b-abea-de6398fefd72"
              title="Arrows highlighting glycans with incorrect and missing boundaries">
-      </a><br>
+      <br>
       <em>Fig. A. Annotated glycans with incorrect and missing boundaries</em>
     </td>
     <td align="center">
-      <a href="" target="_blank">
         <img width="300" height="200"
              src="https://github.com/user-attachments/assets/87dac807-785b-4914-982d-f7153b6ae333"
              title="Corrected boundaries">
-      </a><br>
+      <br>
       <em>Fig. B. Corrected boundaries</em>
     </td>
   </tr>
@@ -89,7 +87,7 @@ To see how boundary correction is performed in Adobe, refer to the GIF after the
 To correct a boundary, click on the incorrect red rectangle and adjust it by dragging its edges so that it surrounds only the relevant glycan, without overlapping adjacent structures. If possible, include a small margin around the glycan while ensuring that only the glycan remains within the box. The GIF below demonstrates this process.
 
 <p align = "center">
-<a href="" target="_blank"> <img width="450" height="270" alt="image" src="https://github.com/user-attachments/assets/9c791472-6280-49f7-8ded-541aaaa9dc91" title="GIF showing how to correct boundary" /> </a> </p>
+<img width="450" height="270" alt="image" src="https://github.com/user-attachments/assets/9c791472-6280-49f7-8ded-541aaaa9dc91" title="GIF showing how to correct boundary" /></p>
 <br>
 
 <i><b>Part 2: Addition</i></b>
@@ -103,19 +101,17 @@ A GIF below demonstrates this step.
 <table>
   <tr>
     <td align="center">
-      <a href="" target="_blank">
         <img width="150" height="300"
              src="https://github.com/user-attachments/assets/e56d889e-4735-4186-aee1-ec1f7f261f9d"
              title="Selecting Rectangle Option in Tool Panel in Adobe Acrobat">
-      </a><br>
+         <br>
       <em>Fig. C. Selecting Rectangle Option in the Tool Panel <br>in Adobe Acrobat</em>
     </td>
     <td align="center">
-      <a href="" target="_blank">
         <img width="400" height="300"
              src="https://github.com/user-attachments/assets/2e5dcd5f-653f-42aa-811b-1d27151c05ba"
              title="Drawing boundary for missed glycan">
-      </a><br>
+         <br>
       <em>GIF: Drawing boundary for missed glycan</em>
     </td>
   </tr>
@@ -135,19 +131,17 @@ Continue with the next consecutive ID (e.g., G2.78).
 <table>
   <tr>
     <td align="center">
-      <a href="" target="_blank">
         <img width="300" height="260"
              src="https://github.com/user-attachments/assets/096f326b-4b9d-48c6-8a24-8e9af1b23625"
              title="Selecting "Open-Pop Up Note">
-      </a><br>
+         <br>
       <em>Fig. D. Selecting "Open-Pop Up Note"</em>
     </td>
     <td align="center">
-      <a href="" target="_blank">
         <img width="400" height="250"
              src="https://github.com/user-attachments/assets/22eab85b-13f2-454f-ac5c-a2be1ae0d603"
              title="Assigning a new ID for missed glycan">
-      </a><br>
+         <br>
       <em>GIF: Assigning a new ID for missed glycan</em>
     </td>
   </tr>
@@ -165,11 +159,10 @@ Finally, add the **newly assigned ID** to the **TSV** file (Fig. E) to ensure sy
 <table>
   <tr>
     <td align="center">
-      <a href="" target="_blank">
         <img width="390" height="300"
              src="https://github.com/user-attachments/assets/bfbf4fd6-0921-452f-8691-afb22e539840"
              title="Adding the new ID in the TSV file">
-      </a><br>
+         <br>
       <em>Fig. E. Adding the new ID in the TSV file</em>
   </tr>
 </table>
@@ -187,19 +180,17 @@ However, single monosaccharides **without** linkages should be **ignored** (no b
 <table>
   <tr>
     <td align="center">
-      <a href="" target="_blank">
         <img width="290" height="200"
              src="https://github.com/user-attachments/assets/586f8c8f-faf1-4b36-8863-9bb907509707"
              title="Boundary Annotation for Missed Single- and Double-Link Glycans">
-      </a><br>
+         <br>
       <em>Fig. F. Boundary Annotation for Missed Single- and <br>Double-Link Glycans (Red rectangles)</em>
     </td>
     <td align="center">
-      <a href="" target="_blank">
         <img width="400" height="200"
              src="https://github.com/user-attachments/assets/ac699e2d-f31e-48ae-a7d1-37da4c4b9ab9"
              title="Updating new IDs in the TSV file">
-      </a><br>
+         <br>
       <em>Fig. G. Updating new IDs in the TSV file</em>
     </td>
   </tr>
